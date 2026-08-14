@@ -1,0 +1,99 @@
+/* =========================================================
+   I PANEL LLC — DESIGN TOKENS
+   Palette: warm white / cream / charcoal / walnut wood / stone gray
+   ========================================================= */
+:root {
+  /* --- Color: neutrals --- */
+  --color-warm-white: #FAF8F4;
+  --color-cream: #F1ECE2;
+  --color-charcoal: #262320;
+  --color-charcoal-soft: #4A453F;
+  --color-stone: #8C877D;
+  --color-stone-light: #D8D3C7;
+  --color-border: #E3DDD0;
+
+  /* --- Color: wood accent (muted walnut, not orange/terracotta) --- */
+  --color-walnut: #6B5642;
+  --color-walnut-dark: #4E4030;
+  --color-walnut-light: #A78B6C;
+
+  /* --- Color: status --- */
+  --color-success: #4B6E52;
+  --color-success-bg: #EBF1EA;
+  --color-error: #A6483B;
+  --color-error-bg: #F7EAE7;
+
+  /* --- Surfaces --- */
+  --surface-page: var(--color-warm-white);
+  --surface-raised: #FFFFFF;
+  --surface-muted: var(--color-cream);
+  --surface-dark: var(--color-charcoal);
+
+  /* --- Typography --- */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --fs-h1: clamp(2.4rem, 4vw + 1rem, 4.2rem);
+  --fs-h2: clamp(1.9rem, 2.4vw + 1rem, 2.7rem);
+  --fs-h3: clamp(1.35rem, 1.2vw + 1rem, 1.7rem);
+  --fs-h4: 1.15rem;
+  --fs-body-lg: 1.125rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-caption: 0.75rem;
+
+  --lh-tight: 1.12;
+  --lh-snug: 1.3;
+  --lh-body: 1.65;
+
+  --ls-eyebrow: 0.16em;
+  --ls-caption: 0.08em;
+
+  /* --- Spacing scale --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --section-pad-y: clamp(3.5rem, 7vw, 7rem);
+  --content-max: 1280px;
+  --content-narrow: 760px;
+
+  /* --- Radius (kept minimal — architectural, not rounded) --- */
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+
+  /* --- Shadow (subtle only) --- */
+  --shadow-sm: 0 1px 2px rgba(38, 35, 32, 0.06);
+  --shadow-md: 0 6px 20px rgba(38, 35, 32, 0.08);
+  --shadow-lg: 0 16px 40px rgba(38, 35, 32, 0.12);
+
+  /* --- Motion --- */
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+  --dur-slow: 420ms;
+
+  /* --- Layout --- */
+  --nav-height: 76px;
+  --z-nav: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
